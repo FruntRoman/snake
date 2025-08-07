@@ -1,0 +1,10 @@
+body {
+  background: #222;
+  color: white;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 1rem;
+}
+canvas {
+  margin-top: 1rem;
+}
